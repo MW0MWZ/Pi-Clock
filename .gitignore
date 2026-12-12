@@ -28,7 +28,6 @@ maps/output/
 
 # Temporary files
 temp/
-**/CLAUDE.md
 Dockerfile
 renderer/pi-clock
 renderer/pi-clock-splash
