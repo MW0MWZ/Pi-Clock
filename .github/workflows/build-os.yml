@@ -612,7 +612,7 @@ jobs:
       with:
         name: Pi-Clock-${{ env.VERSION }}
         path: artifacts/
-        retention-days: 90
+        retention-days: 1
 
     - name: Create Release
       if: github.ref == 'refs/heads/main'
